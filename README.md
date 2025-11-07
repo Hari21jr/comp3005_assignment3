@@ -12,7 +12,8 @@ This project connects a Python app to a PostgreSQL database and performs all fou
 
 A short demo video showing the setup and all operations can be viewed here:  
 
-\*\*https://screenrec.com/share/9atxs5LM2P\*\*
+https://screenrec.com/share/9atxs5LM2P
+
 
 
 
@@ -53,6 +54,7 @@ python -m venv .venv
 pip install -r requirements.txt
 
 python app.py
+
 
 
 
